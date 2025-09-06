@@ -1,0 +1,53 @@
+.container {
+
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#Submitbtn {
+    background-color: #402a6b;
+    /* Green */
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.5rem;
+
+    cursor: pointer;
+}
+
+#Submitbtn:hover {
+    background-color: #6b3da6;
+}
+
+#Submitbtn:active {
+    background-color: #9b80be;
+}
+
+input {
+    font-size: 2rem;
+    text-align: center;
+    width: 150px;
+    font-weight: bold;
+
+}
+
+#diceResults {
+    margin: 20px;
+    font-size: 3rem;
+    color: #060110f7;
+}
+
+#diceImages {
+    margin: 20px;
+    width: 150px;
+    height: 150px;
+    display: flex;
+
+
+}

@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightpink;
+
+}
+
+#CountLabel {
+    display: block;
+    text-align: center;
+    font-size: 10em;
+}
+
+.btnCont {
+    text-align: center;
+    gap: 10px;
+
+
+}
+
+.buttons {
+
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 1.5em;
+    background-color: rgb(243, 143, 158);
+
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+.buttons:hover {
+    background-color: rgb(227, 80, 102);
+
+}

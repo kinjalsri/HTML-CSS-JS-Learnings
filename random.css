@@ -1,0 +1,25 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+#randomBtn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 2.5em;
+    background-color: rgb(243, 143, 158);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+
+#randomBtn:hover {
+    background-color: rgb(227, 80, 102);
+}
+
+#randomLabel {
+
+    font-size: 2em;
+    margin-top: 20px;
+    color: darkslategray;
+}

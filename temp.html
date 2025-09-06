@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Conversion</title>
+    <link rel="stylesheet" href="temp.css">
+</head>
+
+<body>
+    <form>
+        <h1>Temperature Conversion:</h1>
+        <input type="number" id="tempInput" placeholder="Enter temperature" value="0">
+        <br><br>
+
+        <input type="radio" id="celciusBtn" name="temp" value="celcius">
+        <label for="celciusBtn">Celcius → Fahrenheit</label>
+        <br>
+
+        <input type="radio" id="fahrenheitBtn" name="temp" value="fahrenheit">
+        <label for="fahrenheitBtn">Fahrenheit → Celcius</label>
+        <br><br>
+
+
+        <button type="button" onclick="convert()" id="convertBtn">Convert</button>
+        <h2 id="resultLabel"> </h2>
+    </form>
+
+
+
+    <script src="temp.js"></script>
+</body>
+
+</html>

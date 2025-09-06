@@ -1,0 +1,67 @@
+body {
+    background-color: #89c6ef;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: rgb(8, 39, 239);
+}
+
+.choices {
+    margin-bottom: 30px;
+}
+
+.choices button {
+    font-size: 3rem;
+    min-width: 60px;
+    min-height: 60px;
+    margin: 0 5px;
+    cursor: pointer;
+    border: none;
+    background-color: #1e1ae685;
+    border-radius: 250px;
+    border-radius: 10px;
+    transition: transform 0.2s;
+
+}
+
+.choices button:hover {
+    background-color: #a4a3ed85;
+    transform: scale(1.1);
+}
+
+#playerChoice,
+#computerChoice {
+    font-size: 2rem;
+    margin: 10px 0;
+}
+
+#resultDisplay {
+    font-size: 5rem;
+    margin-top: 20px;
+    color: #333;
+
+}
+
+.greenText {
+    color: green !important;
+}
+
+.redText {
+    color: red !important;
+}
+
+.yellowText {
+    color: goldenrod !important;
+}
